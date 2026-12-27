@@ -19,7 +19,7 @@
 * **Стек:** .NET 10 SDK, `System.Diagnostics.EventLog`
 
 ```bash
-git clone [https://github.com](https://github.com/rj270387-maker/Event4625Auditor)
+git clone https://github.com/rj270387-maker/Event4625Auditor
 cd Event4625Auditor
 dotnet run
 ```
