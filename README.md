@@ -19,7 +19,7 @@
 * **Стек:** .NET 10 SDK, `System.Diagnostics.EventLog`
 
 ```bash
-git clone https://github.com
+git clone [https://github.com](https://github.com/rj270387-maker/Event4625Auditor)
 cd Event4625Auditor
 dotnet run
 ```
@@ -47,4 +47,4 @@ dotnet run
 
 ---
 
-Разработка утилит на C# / .NET, парсеров и кастомных плагинов под заказ: [Boosty (RJohnDev)](https://boosty.to/rjohn_dev)
+Разработка утилит на C# / .NET, парсеров и кастомных плагинов под заказ: [Boosty (RJohnDev)](https://boosty.to/rjohn_dev?utm_source=github&utm_medium=repository&utm_campaign=event4625_auditor)
